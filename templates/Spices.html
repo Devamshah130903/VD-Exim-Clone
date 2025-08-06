@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VD Exim</title>
+    <link rel="stylesheet" href="{% static 'css/style3.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+<body>
+    <header>
+        
+        <nav id="navbar">
+            <div class="container" id="homepage1">
+                <img src="{% static 'Images/VD Logo.png' %}" class="VDLogo" id="VDLogo" alt="VDLogo">
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalImage" src="" alt="Product Image">
+                <div id="modalTitle"></div>
+                <button id="addToCartBtn">Add to Cart</button>
+            </div>
+        </div>
+        
+        <div class="footer-line"></div>
+    </header>
+
+    <section>
+        <h1 style="text-align: center; font-size: 50px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #4a4a4a;">Spices </h1>
+        <br>
+        <br>
+        <div id="allimages" class="Images">
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/coriander seed and powder.jpeg' %}" alt="Coriander Seed And Powder">Coriander Seed And Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Chilli.png' %}" alt="Red Chilli Whole And Powder">Red Chilli Whole And Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Black-Pepper-Powder-4.jpg' %}" alt="Black Pepper Whole And Powder">Black Pepper Whole And Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/haldi.jpg' %}" alt="Turmeric Whole And Powder">Turmeric Whole And Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/tamalpatra.jpg' %}" alt="Bay leaves">Bay leaves</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/ajwain.jpg' %}" alt="Ajwain">Ajwain</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/metnut.jpg' %}" alt="Nut Meg">Nut Meg</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/cardom.jpg' %}" alt="Cardom Green">Cardom Green</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Isub_gul.jpg' %}" alt="Isabgol">Isabgol</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/cumin.jpg' %}" alt="Cumin Seeds And Powder">Cumin Seeds And Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/ambli.jpg' %}" alt="Tamarind">Tamarind</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/taj.jpg' %}" alt="Cinnamon Stick">Cinnamon Stick</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/laving.webp' %}" alt="clove">clove</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/asafoetida.jpg' %}" alt="Asafoetida(Hing)">Asafoetida(Hing)</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/sesama_seed.jpg' %}" alt="Sesame seeds">Sesame seeds</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/fennel seed.jpeg' %}" alt="Fennel Seeds">Fennel Seeds</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/badhiyastaranis.jpg' %}" alt="Badiyan Phool/Star anise">Badiyan Phool/Star anise</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/poppy_seeds.jpg' %}" alt="Poppy seeds">Poppy seeds</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/methi.jpg' %}" alt="Fenugreek Seed">Fenugreek Seed</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/flex.jpg' %}" alt="Flax Seeds">Flax Seeds</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/mustard_seeds_bold.webp' %}" alt="Mustard Seeds Bold">Mustard Seeds Bold</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/mustard seed.jpeg' %}" alt="Mustard Seeds Small">Mustard Seeds Small</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/mustard_crushed.jpg' %}" alt="Mustard Crushed">Mustard Crushed</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/salt.jpg' %}" alt="Salt">Salt</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/pink salt.jpeg' %}" alt="Pink Salt Powder">Pink Salt Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/black_salt.jpg' %}" alt="Black Salt Powder">Black Salt Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/kokam.webp' %}" alt="Garcinia Indica (Kokum)">Garcinia Indica (Kokum)</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/coriander cumin powder.jpeg' %}" alt="coriander cumin powder">coriander cumin powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/fenugreek crushed.jpg' %}" alt="Fenugreek Crushed">Fenugreek Crushed</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/cardom_black.jpg' %}" alt="Cardamom Black">Cardamom Black</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Mace.jpg'%}" alt="Mace (Javentri)">Mace (Javentri)</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/kasuri_methi.jpg' %}" alt="Kasuri Methi">Kasuri Methi</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/dhanadal.webp' %}" alt="Roasted Coriander Seeds (Dhanadal)">Roasted Coriander Seeds (Dhanadal)</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/ginger.jpg' %}" alt="Dry Ginger WHOLE And Powder">Dry Ginger WHOLE And Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/White_Pepper_Whole.jpg'%}" alt="White Pepper Whole and Powder">White Pepper Whole and Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Licorise-Root-Powder.webp'%}" alt="Licorice Root Whole and powder">Licorice Root Whole and powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Ganthoda_Whole.jpg' %}" alt="Ganthoda Whole">Ganthoda Whole</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Gum (Gunder).webp' %}" alt="Gum (Gunder)">Gum (Gunder)</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/ganthoda powder.jpg' %}" alt="Ganthoda Powder">Ganthoda Powder</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/chilli powder reshamlal.jpeg' %}" alt="Chilli Powder Reshamlal">Chilli Powder Reshamlal</div>
+            </div>
+            <div class="spicesimages">
+                <div><img src="{% static 'Images/Chilli_Powder_Kashmiri.jpeg' %}" alt="Chilli Powder Kashmiri">Chilli Powder Kashmiri</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <!-- VD Logo and Social Media Icons -->
+            <div class="logo-and-icons">
+                <span>
+                    <img src="{% static 'Images/VD Logo.png' %}" alt="VD Logo" id="VDLogo">
+                </span>
+    
+                <!-- Social Media Icons below VD Logo -->
+                <div class="social-icons">
+                    <a href="https://vdexim.in/" target="_blank" class="VD Exim"><i class="fab fa-google"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100090020185715&mibextid=ZbWKwL" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/vrajlaldiyaljishah?igsh=MTFzeDJ5MzVmcXppZA==" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+    
+            <!-- Horizontal Line between Logo and Menu -->
+            <div class="horizontal-line"></div>
+    
+            <!-- Menu on the Right Side -->
+            <div class="footer-menu">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}     ">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="{% static 'js/script3.js' %}"></script>
+</body>
+</html>

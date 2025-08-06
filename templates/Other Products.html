@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VD Exim</title>
+    <link rel="stylesheet" href="{% static 'css/style7.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="container" id="homepage1">
+                <img src="{% static 'Images/VD Logo.png' %}" class="VDLogo" id="VDLogo" alt="VDLogo">
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalImage" src="" alt="Product Image">
+                <div id="modalTitle"></div>
+                <button id="addToCartBtn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="footer-line"></div>
+
+    </header>
+
+    <section>
+        <h1 style="text-align: center; font-size: 50px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #4a4a4a;">
+            Other Products
+        </h1>
+        <br><br>
+        <div id="allimages" class="otherproducts">
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Misri_Crystal.jpg' %}" alt="Misri Crystal">Misri Crysatal</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/SUGAR POWDER FINE.jpg' %}" alt="Sugar Powder Fine">Sugar Powder Fine</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/tea_masala.jpg' %}" alt="Tea Masala">Black Pepper Tea Masala</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Charoli.jpg' %}" alt="Charoli">Charoli</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Triphala_Powder.jpg' %}" alt="Triphala Powder">Triphala Powder</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/multan_miti.jpg' %}" alt="Multani Mitti Powder">Multani Mitti Powder</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Shatavari_powder.jpg' %}" alt="Shatavari powder">Shatavari powder</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/White Museli.jpg' %}" alt="White Museli">White Museli</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Mulethi Whole.jpg' %}" alt="Mulethi Whole">Mulethi Whole</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Ashvagandha  Powder.jpg' %}" alt="Ashvagandha Powder">Ashvagandha Powder</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Sabudana.jpg' %}"  alt="Sabudana">Sabudana</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Asariyo Seeds.jpg' %}" alt="Asariyo Seeds">Asariyo Seeds</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Semolina.jpg' %}"  alt="Semolina">Semolina</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Corn Flour.jpg' %}" alt="Corn Flour">Corn Flour</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Amla dry.jpg' %}" alt="Amla dry">Amla dry</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Amla Powder.jpg' %}" alt="Amla Powder">Amla Powder</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src="{% static 'Images/Starch Powder.jpg' %}" alt="Starch Powder">Starch Powder</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Betelnut Slices.jpg' %}" alt="Betelnut Pooja Sopari">Betelnut Pooja Sopari</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Abil.jpg' %}" alt="Abil">Abil</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/gulal.jpg' %}" alt="Gulal">Gulal</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Kumkum.jpg' %}" alt="Kumkum">Kumkum</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Camphor Cubes.jpg' %}" alt="Camphor Cubes">Camphor Cubes</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Guggul.jpg' %}" alt="Guggul">Guggul</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Poha.jpg' %}" alt="Poha">Poha</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Murmura.jpg' %}" alt="Murmura">Murmura</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Samo.jpg' %}" alt="Samo">Samo</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Rajigro Whole.jpg' %}" alt="Rajigro Whole">Rajigro Whole</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Rajigro Flour.jpg' %}" alt="Rajigro Flour">Rajigro Flour</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Kamar Kakdi.jpg' %}" alt="Kamar  Kakdi">Kamar Kakdi</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Melon Seeds (Magajtari).jpg' %}" alt="Melon Seeds (Magajtari)">Melon Seeds (Magajtari)</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Coconut Shell.jpg' %}" alt="Coconut Shell">Coconut Shell</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/IMG_6840.jpeg' %}" alt="Berda Chal">Berda Chal</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/de9a8143-e8e4-44b9-bdc6-7b8c3163194f.jpg' %}" alt="havan samidha">Havan Samidha</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Salem Panjo.jpg'%}" alt="Salem Panjo">Salem Panjo</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Misri whole (khada).jpg' %}" alt="Misri whole (khada)">White Misri whole (khada)</div>
+            </div>
+            <div class="otherproductimages">
+                <div><img src= "{% static 'Images/Coconut Crused.jpg' %}" alt="Desiccated Coconut">Desiccated Coconut (Thin/Thick)</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <!-- VD Logo and Social Media Icons -->
+            <div class="logo-and-icons">
+                <span>
+                    <img src= "{% static 'Images/VD Logo.png' %}" alt="VD Logo" id="VDLogo">
+                </span>
+
+                <!-- Social Media Icons below VD Logo -->
+                <div class="social-icons">
+                    <a href="https://vdexim.in/" target="_blank" class="VD Exim"><i class="fab fa-google"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100090020185715&mibextid=ZbWKwL" target="_blank"
+                        class="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/vrajlaldiyaljishah?igsh=MTFzeDJ5MzVmcXppZA==" target="_blank"
+                        class="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Horizontal Line between Logo and Menu -->
+            <div class="horizontal-line"></div>
+
+            <!-- Menu on the Right Side -->
+            <div class="footer-menu">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact'%}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'js/script7.js' %}"></script>
+</body>
+
+</html>

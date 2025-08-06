@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VD Exim</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="container" id="homepage1">
+                <img src="{% static 'Images/VD Logo.png' %}" class="VDLogo" alt="VDLogo">
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="footer-line"></div>
+    </header>
+
+    <section>
+        <h1 style="text-align: center; font-size: 50px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Home</h1>
+        <br><br>
+
+        <!-- Animation Images Section -->
+        <div class="container2">
+            <img src="{% static 'Images/Animation image1.jpg' %}" alt="animation 1" class="img1">
+            <img src="{% static 'Images/Animation image2.jpg' %}" alt="animation 2" class="img2">
+        </div>
+
+        <!-- Features List Section -->
+        <div class="container3" id="homepage3">
+            <ul>
+                <li><i class="fas fa-truck"></i><span>Home Delivery Available</span></li>
+                <li><i class="fas fa-leaf"></i><span>Always natural and organic Products</span></li>
+                <li><i class="fas fa-check-circle"></i><span>Superior Quality</span></li>
+                <li><i class="fas fa-headset"></i><span>Great customer support</span></li>
+            </ul>
+        </div>
+
+        <!-- Product Categories Section -->
+        <div class="container4" id="homepage4">
+            <div class="item">
+                <a href="{% url 'Spices' %}"><img src="{% static 'Images/Masala.jpg' %}" alt="Spices" id="Masala"></a>
+                <p>Spices</p>
+            </div>
+            <div class="item">
+                <a href="{% url 'Dry Fruits' %}"><img src="{% static 'Images/Dryfruits.jpg' %}" alt="Dry Fruits" id="Dryfruits"></a>
+                <p>Dry Fruits</p>
+            </div>
+            <div class="item">
+                <a href="{% url 'Export Corner' %}"><img src="{% static 'Images/Export Products.jpg' %}" alt="Export Products" id="ExportProducts"></a>
+                <p>Export Products</p>
+            </div>
+        </div>
+
+        <!-- Export Corner Info Section -->
+        <div class="container5" id="homepage5">
+            <p>We are happy to connect with importers worldwide. Look at the Export Corner for more information.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <!-- VD Logo and Social Media Icons -->
+            <div class="logo-and-icons">
+                <span>
+                    <img src="{% static 'Images/VD Logo.png' %}" alt="VD Logo" class="footer-logo">
+                </span>
+    
+                <!-- Social Media Icons -->
+                <div class="social-icons">
+                    <a href="https://vdexim.in/" target="_blank" class="VDExim"><i class="fab fa-google"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100090020185715&mibextid=ZbWKwL" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/vrajlaldiyaljishah?igsh=MTFzeDJ5MzVmcXppZA==" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+    
+            <!-- Horizontal Line -->
+            <div class="horizontal-line"></div>
+    
+            <!-- Footer Menu -->
+            <div class="footer-menu">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

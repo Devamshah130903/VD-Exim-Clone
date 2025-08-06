@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VD Exim</title>
+    <link rel="stylesheet" href="{% static 'css/style6.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="container" id="homepage1">
+                <img src="{% static 'Images/VD Logo.png' %}" class="VDLogo" id="VDLogo" alt="VDLogo">
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalImage" src="" alt="Product Image">
+                <h2 id="modalTitle">Product Title</h2>
+                <button id="addToCartButton">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="footer-line"></div>
+    </header>
+
+    <section>
+        <h1 style="text-align: center; font-size: 50px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #4a4a4a;">Dry Fruits</h1>
+        <br><br>
+
+        <div id="allimages" class="Images">
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/Cashews.jpg' %}" alt="Cashews">Cashews pieces (Tukda & Fada)</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/almonds.jpg' %}" alt="Almonds">Almonds</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/Raisins Black.jpg' %}" alt="Raisins Black">Raisins Black</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/raisins_green.jpg' %}" alt="Raisins">Raisins</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/walnut_pieces.jpg' %}" alt="Walnut">Walnut</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/pistachios_plain.jpg' %}" alt="Pistachios Plain">Pistachios Plain</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/pistachios_salted.jpg' %}" alt="Pistachios Salted">Pistachios Salted</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/dates.jpg' %}" alt="Dates">Dates</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/dry_dates.jpg' %}" alt="Dry Dates">Dry Dates</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/Dry Figs.jpg' %}" alt="Dry Figs">Dry Figs (Anjeer)</div>
+            </div>
+            <div class="dryfuitsimages">
+                <div><img src="{% static 'Images/walnuts_whole.jpeg' %}" alt="Walnut">Walnut Whole Pieces 2/3/4 pieces</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <!-- VD Logo and Social Media Icons -->
+            <div class="logo-and-icons">
+                <span>
+                    <img src="{% static 'Images/VD Logo.png' %}" alt="VD Logo" id="VDLogo">
+                </span>
+
+                <!-- Social Media Icons below VD Logo -->
+                <div class="social-icons">
+                    <a href="https://vdexim.in/" target="_blank" class="VD Exim"><i class="fab fa-google"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100090020185715&mibextid=ZbWKwL" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/vrajlaldiyaljishah?igsh=MTFzeDJ5MzVmcXppZA==" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Horizontal Line between Logo and Menu -->
+            <div class="horizontal-line"></div>
+
+            <!-- Menu on the Right Side -->
+            <div class="footer-menu">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    {% comment %} <script src="{% static 'vdexim\static\js\script6.js' %}"></script>
+     {% endcomment %}
+     <script src="{% static 'js/script6.js' %}"></script>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header Section */
+#navbar {
+    background-color: #ffffff;
+    padding: 20px 0;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* VD Logo Styling */
+#VDLogo {
+    height: 105px;
+    width: auto;
+}
+
+/* Navigation Menu Styling */
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    flex-grow: 1;
+    margin: 0;
+    padding-left: 0;
+    padding-right: 40px;
+}
+
+ul li {
+    display: inline-block;
+}
+
+ul li a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+ul li a:hover {
+    color: #007bff;
+}
+
+
+/* General Section Styling */
+section {
+    padding: 40px;
+    background-color: #f9f9f9;
+    color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Export Corner Heading */
+h1 {
+    font-size: 50px;
+    color: #4a4a4a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Our Export Corner Subheading */
+h3 {
+    font-size: 2em;
+    color: #333;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Welcome Section Styling */
+#conatiner1 {
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#innercontainer p {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+    text-align: justify;
+    padding: 10px;
+}
+
+/* Product Container Styling */
+#container2 {
+    margin-top: 30px;
+}
+
+/* Product Grid Styling */
+#container2 > div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Individual Product Card */
+.product {
+    width: 200px;     
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    background-color: #fff;
+    padding-bottom: 10px;
+}
+
+/* Product Image Styling */
+.product img {
+    width: 100%;
+    height: 200px;    
+    object-fit: cover;    
+    border-bottom: 2px solid #4caf50;
+    transition: transform 0.3s ease;
+}
+
+.product:hover img {
+    transform: scale(1.05);   
+}
+
+.product:hover {
+    transform: translateY(-10px);
+}
+
+/* Product Name Styling */
+.product {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    padding: 10px
+}
+
+
+
+/* Footer content styling */
+footer {
+    background-color: #f8f8f8;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+.footer-content span {
+    margin-bottom: 15px;
+}
+
+.footer-content img {
+    max-width: 150px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 15px;
+}
+
+.social-icons a {
+    font-size: 30px;
+    color: #333;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+    color: #007bff;
+}
+
+/* Horizontal Line */
+.horizontal-line {
+    border-top: 2px solid #333; 
+    width: 100%; 
+    margin: 20px 0; 
+}
+
+
+.footer-menu {
+    margin-top: 0;
+}
+
+.footer-menu h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-menu ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.footer-menu ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-menu ul li a:hover {
+    color: #007bff;
+}
+.footer-line {
+    width: 100%;
+    height: 5px;
+    background-color: green;
+    margin-top: 20px; 
+}

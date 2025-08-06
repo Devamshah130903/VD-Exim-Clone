@@ -1,0 +1,259 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header Section */
+#navbar {
+    background-color: #ffffff;
+    padding: 20px 0;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* VD Logo Styling */
+#VDLogo {
+    height: 105px;
+    width: auto;
+}
+
+/* Navigation Menu Styling */
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    flex-grow: 1;
+    margin: 0;
+    padding-left: 0;
+    padding-right: 40px;
+}
+
+ul li {
+    display: inline-block;
+}
+
+ul li a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+ul li a:hover {
+    color: #007bff;
+}
+
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main container for images */
+#allimages {
+    display: flex;
+    flex-wrap: wrap;                    
+    gap: 20px;                         
+    justify-content: center;            
+    padding: 20px;
+}
+
+/* Individual Image Box Styling */
+.spicesimages {
+    width: 30%;                         
+    background-color: #fff;           
+    border: 1px solid #ddd;             
+    border-radius: 10px;                
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;                    
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+}
+
+/* Hover effect on image box */
+.spicesimages:hover {
+    transform: translateY(-5px);         
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); 
+}
+
+/* Styling for the product image */
+.spicesimages img {
+    width: 100%;                         
+    height: 200px;                       
+    object-fit: cover;                    
+    transition: transform 0.3s ease-in-out; 
+    padding-bottom: 10px;                 
+}
+
+/* Hover effect on the image */
+.spicesimages:hover img {
+    transform: scale(1.1);                
+}
+
+/* Styling for the image name */
+.spicesimages div {
+    padding: 15px;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .spicesimages {
+        width: 45%;                        
+        margin-bottom: 20px;               
+    }
+}
+
+/* Large screen design */
+@media (min-width: 1024px) {
+    .spicesimages {
+        width: 30%;                       
+    }
+}
+
+
+/* Footer content styling */
+footer {
+    background-color: #f8f8f8;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+.footer-content span {
+    margin-bottom: 15px;
+}
+
+.footer-content img {
+    max-width: 150px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 15px;
+}
+
+.social-icons a {
+    font-size: 30px;
+    color: #333;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+    color: #007bff;
+}
+
+/* Horizontal Line */
+.horizontal-line {
+    border-top: 2px solid #333; 
+    width: 100%; 
+    margin: 20px 0;
+}
+
+
+.footer-menu {
+    margin-top: 0;
+}
+
+.footer-menu h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-menu ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.footer-menu ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-menu ul li a:hover {
+    color: #007bff;
+}
+.footer-line {
+    width: 100%;
+    height: 5px;
+    background-color: green;
+    margin-top: 20px; 
+}
+/* Modal styling */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.modal-content {
+    position: relative;
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 10px;
+}
+.modal-content img {
+    width: 100%;            
+    height: 300px;          
+    object-fit: cover;      
+    border-radius: 10px;    
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.close:hover {
+    color: #000;
+}

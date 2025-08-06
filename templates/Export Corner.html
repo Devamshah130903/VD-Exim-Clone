@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VD Exim</title>
+    <link rel="stylesheet" href="{% static 'css/style4.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="container" id="homepage1">
+                <img src="{% static 'Images/VD Logo.png' %}" class="VDLogo" id="VDLogo" alt="VDLogo">
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="footer-line"></div>
+    </header>
+
+    <section>
+        <h1 style="text-align: center; font-size: 50px; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #4a4a4a;">Export Corner</h1>
+        <br>
+        <br>
+
+        <h3>Our Export Corner</h3>
+        <div id="container1">
+            <h3>Welcome to VD Exim, a Wholesale Retail and Export Merchant of Spices</h3>
+            <div id="innercontainer">
+                <p>We are a registered wholesaler of spices and other products. Our company has made a strong presence in the local market for over 100 years. We are in the process of expanding and setting ourselves into the global market. Our products adhere to international standards, making them highly suitable for your clientele. Our products are sourced from the best farms and processed under stringent quality control measures to ensure exceptional flavor and purity.
+
+                We believe in a mutually beneficial long-term business relationship. We are always happy to embark on a new journey. Reach out to us today!</p>
+            </div>
+        </div>
+
+        <div id="container2">
+            <h3>We specialize in exporting a diverse range of high-quality spices and other products:</h3>
+            <div class="products">
+                <div class="product"> 
+                    <img src="{% static 'Images/makhana.jpg' %}" alt="Makhana">
+                    Makhana
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/Chilliflakes5.jpg' %}" alt="Chili Flakes">
+                    Chili Flakes
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/Isub_gul.jpg'%}" alt="Isabgol">
+                    Isabgol
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/multan_miti.jpg' %}" alt="Multani Miti">
+                    Multani Miti
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/Pineapple_tidbits.jpg' %}" alt="Pineapple tidbits">
+                    Pineapple Tidbits
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/Sliced_Jalapeno.jpg' %}" alt="Sliced Jalapeno">
+                    Sliced Jalapeno
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/haldi.jpg' %}" alt="Turmeric Whole And Powder">
+                    Turmeric Whole And Powder
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/Chilli.png' %}" alt="Red Chilli Whole And Powder">
+                    Red Chilli Whole And Powder
+                </div>
+                <div class="product"> 
+                    <img src="{% static 'Images/Black-Pepper-Powder-4.jpg' %}" alt="Black Pepper Whole And Powder">
+                    Black Pepper Whole And Powder
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo-and-icons">
+                <span>
+                    <img src="{% static 'Images/VD Logo.png' %}" alt="VD Logo" id="VDLogo">
+                </span>
+    
+                <div class="social-icons">
+                    <a href="https://vdexim.in/" target="_blank" class="VD Exim"><i class="fab fa-google"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100090020185715&mibextid=ZbWKwL" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/vrajlaldiyaljishah?igsh=MTFzeDJ5MzVmcXppZA==" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+    
+            <div class="horizontal-line"></div>
+    
+            <div class="footer-menu">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="{% url 'Home' %}">Home</a></li>
+                    <li><a href="{% url 'AboutUs' %}">About Us</a></li>
+                    <li><a href="{% url 'Our Product' %}">Product</a></li>
+                    <li><a href="{% url 'Export Corner' %}">Export Corner</a></li>
+                    <li><a href="{% url 'Contact' %}">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
